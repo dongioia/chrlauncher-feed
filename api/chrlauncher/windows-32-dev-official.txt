@@ -1,1 +1,1 @@
-version=160.0.8192.0;download=https://storage.googleapis.com/chromium-browser-snapshots/Win/1757167/chrome-win.zip;timestamp=1795928913;revision=1757160;size=344489071
+version=160.0.8194.0;download=https://storage.googleapis.com/chromium-browser-snapshots/Win/1757481/chrome-win.zip;timestamp=1796036619;revision=1757432;size=344546131
