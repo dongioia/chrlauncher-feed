@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796056384,
-  "generated_at_iso": "2026-11-30T16:33:04Z",
+  "generated_at": 1796167593,
+  "generated_at_iso": "2026-12-01T23:26:33Z",
   "upstream": "https://chromiumbuilds.org/api/chrlauncher/windows-{arch}-{kind}.txt",
   "entries": [
     {
@@ -9,9 +9,9 @@
       "source": "mirror",
       "errors": [],
       "warnings": [],
-      "previous_version": "160.0.8192.0",
-      "version": "160.0.8194.0",
-      "download": "https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/1757499/chrome-win.zip",
+      "previous_version": "160.0.8194.0",
+      "version": "160.0.8195.0",
+      "download": "https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/1758370/chrome-win.zip",
       "changed": true
     },
     {
@@ -20,9 +20,9 @@
       "source": "mirror",
       "errors": [],
       "warnings": [],
-      "previous_version": "160.0.8192.0",
-      "version": "160.0.8194.0",
-      "download": "https://storage.googleapis.com/chromium-browser-snapshots/Win/1757481/chrome-win.zip",
+      "previous_version": "160.0.8194.0",
+      "version": "160.0.8195.0",
+      "download": "https://storage.googleapis.com/chromium-browser-snapshots/Win/1758385/chrome-win.zip",
       "changed": true
     },
     {
@@ -64,9 +64,9 @@
       "source": "mirror",
       "errors": [],
       "warnings": [],
-      "previous_version": "160.0.8192.0",
-      "version": "160.0.8194.0",
-      "download": "https://storage.googleapis.com/chromium-browser-snapshots/Win/1757481/chrome-win.zip",
+      "previous_version": "160.0.8194.0",
+      "version": "160.0.8195.0",
+      "download": "https://storage.googleapis.com/chromium-browser-snapshots/Win/1758385/chrome-win.zip",
       "changed": true
     },
     {
